@@ -31,10 +31,8 @@ Também tenho experiência com:
 **Ferramentas e tecnologias**
 
 - Git
-- GitHub
 - VS Code
-- JSON Server
-- LocalStorage
+- JSON Server  
 
 ## 📂 Projetos
 
