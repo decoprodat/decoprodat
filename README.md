@@ -32,7 +32,7 @@ Também tenho experiência com:
 
 - Git
 - VS Code
-- JSON Server  
+  
 
 ## 📂 Projetos
 
@@ -40,8 +40,7 @@ Também tenho experiência com:
 
 Sistema web desenvolvido para gerenciamento de merenda escolar, com controle
 de estoque, validade dos alimentos, usuários e diferentes níveis de acesso.
-Projeto desenvolvido como trabalho acadêmico utilizando HTML, CSS, JavaScript,
-Bootstrap, JSON Server e LocalStorage.
+Projeto desenvolvido como trabalho acadêmico utilizando HTML, CSS, JavaScript, Bootstrap, com versionamento em Git e GitHub.
 
 🔹 **Sistema de Gerenciamento de Funcionários**
 
