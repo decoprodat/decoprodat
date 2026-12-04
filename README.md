@@ -41,6 +41,7 @@ Também tenho experiência com:
 Sistema web desenvolvido para gerenciamento de merenda escolar, com controle
 de estoque, validade dos alimentos, usuários e diferentes níveis de acesso.
 Projeto desenvolvido como trabalho acadêmico utilizando HTML, CSS, JavaScript, Bootstrap, com versionamento em Git e GitHub.
+🔹**[Merenda Plus](https://github.com/decoprodat/Merenda-Escolar-Plus)*
 
 🔹 **Sistema de Gerenciamento de Funcionários**
 
@@ -52,10 +53,20 @@ persistência de dados em arquivos.
 Projeto desenvolvido para praticar manipulação de arquivos, funções, listas,
 dicionários e processamento de dados.
 
-🔹 **Projetos Web**
+🔹 **Turin Schuhe Conection**
 
 Aplicações desenvolvidas durante minha formação utilizando HTML, CSS,
 JavaScript, Bootstrap e JSON.
+🔹**[Turin Schuhe Conection](https://github.com/decoprodat/Turin-Schuhe-Connection.git)*
+
+🔹 **IA GAME**
+
+Jogo desenvolvido em Python com Pygame que desafia o jogador a identificar qual
+imagem foi gerada por Inteligência Artificial. O projeto aborda o uso responsável
+da IA, trabalhando análise crítica de conteúdo e reconhecimento de imagens
+artificiais. Desenvolvido em grupo como projeto final da disciplina, utilizando
+funções, dicionários, persistência em arquivos e testes automatizados com pytest.
+🔹 **[IA GAME](https://github.com/decoprodat/pygame-projeto-final)**
 
 ## 📚 Atualmente estudando
 
@@ -73,5 +84,6 @@ e continuar evoluindo como desenvolvedor.
 
 ## 📫 Contato
 
-🔗 [LinkedIn](https://www.linkedin.com/in/andré-luiz-a9189440b/)
+🔗 [LinkedIn](https://www.linkedin.com/in/andré-luiz-pinheiro-lopes/)
+🔗 [Email](andreprodat97@gmail.com)
 
