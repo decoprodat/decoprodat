@@ -41,7 +41,7 @@ Também tenho experiência com:
 Sistema web desenvolvido para gerenciamento de merenda escolar, com controle
 de estoque, validade dos alimentos, usuários e diferentes níveis de acesso.
 Projeto desenvolvido como trabalho acadêmico utilizando HTML, CSS, JavaScript, Bootstrap, com versionamento em Git e GitHub.
-🔹**[Merenda Plus](https://github.com/decoprodat/Merenda-Escolar-Plus)*
+🔹**[Merenda Plus](https://github.com/decoprodat/Merenda-Escolar-Plus)**
 
 🔹 **Sistema de Gerenciamento de Funcionários**
 
@@ -57,7 +57,7 @@ dicionários e processamento de dados.
 
 Aplicações desenvolvidas durante minha formação utilizando HTML, CSS,
 JavaScript, Bootstrap e JSON.
-🔹**[Turin Schuhe Conection](https://github.com/decoprodat/Turin-Schuhe-Connection.git)*
+🔹**[Turin Schuhe Conection](https://github.com/decoprodat/Turin-Schuhe-Connection.git)**
 
 🔹 **IA GAME**
 
